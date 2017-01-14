@@ -1,3 +1,3 @@
 # Elexis Ungrad
 
-[tips](tips]
+[Tipps](tipps)
