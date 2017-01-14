@@ -1,6 +1,6 @@
 ## upper/lower case tablenames in mysql on a linux server
 
-There's a conbstant irritation, since uper/lower case was not applied consequently, and especially, if a developer uses a windows machine, sometimesaccess imply doesn't work.
+There's a constant irritation, since uper/lower case was not applied consequently, and especially, if a developer uses a windows machine, sometimesacces simply doesn't work.
 So better use only lower case in table names.
 
 But if you have already an Elexs database with upper case? or even mixed case? No Problem in Windows, but in Linux do the following:
