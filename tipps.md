@@ -15,5 +15,6 @@ Then all table names will be consistently lower case, and queries will be transf
 
 Note: lower_case_table_names=2 doesn't work on linux. The mysql server resets this always to 0 on startup. But the vaule 1 is ok.
 
+[reference: mysql docs](http://dev.mysql.com/doc/refman/5.7/en/identifier-case-sensitivity.html)
 
 
