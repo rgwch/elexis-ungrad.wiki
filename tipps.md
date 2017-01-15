@@ -13,7 +13,7 @@ But if you have already an Elexs database with upper case? or even mixed case? N
 
 Then all table names will be consistently lower case, and queries will be transformed into lower case.
 
-Note: lower_case_table_names=2 doesn't work on linux. The mysql server resets this always to 0 on startup. But the vaule 1 is ok.
+Note: lower_case_table_names=2 doesn't work on linux. The mysql server resets this always to 0 on startup. But the value 1 is ok and works as expected.
 
 [reference: mysql docs](http://dev.mysql.com/doc/refman/5.7/en/identifier-case-sensitivity.html)
 
