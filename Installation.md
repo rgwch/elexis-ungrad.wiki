@@ -20,6 +20,7 @@ Wählen Sie im Elexis-Menü "Hilfe->Neue Software installieren". Wählen Sie aus
 Wir empfehlen als minimalen Ausgangspunkt folgende Plugins: Basispakete/Elexis Swiss OpenSource Feature, Dokumentenverwaltung/Omnivore, Finanzen/PDF Rechnungsdrucker mit QR-Code,Organisation/Agenda Feature. Nach Kliock auf "weiter" müssen Sie bestätigen, dass Sie der Update-Site vertrauen. Nach der Installation sollten Sie Elexis neu starten. 
 
 Danach erfolgt die Installation der Ungrad-Pluigins. Währen Sie erneut "Hilfe->Neue Software installieren", diesmal aber die "Ungrad" Site. Hier empfehle ich, aus "Befunde", "Document Manager" und "Ungrad Gemeinsames" alles auszuwählen, aus "Finanzen" die "Tarmed Bills with QR", und aus "Importer" nur, was Sie benötigen. Erneut nmüssen Sie der Update-Seite vertrauen und Elexis neu starten.
+![grafik](https://github.com/user-attachments/assets/c3a8748a-4c18-46ae-a21e-685f30cecb6d)
 
 Dann können Sie mit der [Konfiguration](Konfiguration) weiter machen.
 
