@@ -1,4 +1,4 @@
-* Installieren Sie Java 17 für Ihr Betriebssystem. Es genbügt das JRE. Wir empfehlenb, die Version von [Adoptium](https://adoptium.net/de/temurin/releases/) zu verwenden, da die Originalversion von Oracle mit schwierig verständlichen Lizenzbedinungen belastet ist.
+* Installieren Sie Java 17 für Ihr Betriebssystem. Es genügt das JRE. Wir empfehlenb, die Version von [Adoptium](https://adoptium.net/de/temurin/releases/) zu verwenden, da die Originalversion von Oracle mit schwierig verständlichen Lizenzbedinungen belastet ist.
 ![grafik](https://github.com/user-attachments/assets/4d590aef-9797-49fc-aa4b-8141cef5128b)
 
 * Gehen Sie zum [Elexis Ungrad Repository](https://www.elexis.ch/ungrad2024/3.12/products/) und laden Sie dort das Paket für Ihr Betriebssystem herunter.
