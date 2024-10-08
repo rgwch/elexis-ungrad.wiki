@@ -1,3 +1,5 @@
+Dies ist nur eine Kurzversion. Suführlichere Installationsanleitungen finden Sie auf elexis.info und medelexis.ch
+
 ## Java installieren 
 Installieren Sie Java 17 für Ihr Betriebssystem. Es genügt das JRE. Wir empfehlenb, die Version von [Adoptium](https://adoptium.net/de/temurin/releases/) zu verwenden, da die Originalversion von Oracle mit schwierig verständlichen Lizenzbedinungen belastet ist.
 ![grafik](https://github.com/user-attachments/assets/4d590aef-9797-49fc-aa4b-8141cef5128b)
