@@ -24,7 +24,7 @@ Elexis Ungrad kann seit Version 2018 standardkonforme QR-Codes auf PDF ausgeben,
 
 QrBills benötigt die QR-IBAN Nummer Ihres Kontos, die Sie bei Ihrer Bank verlangen müssen. Das ist nicht dieselbe IBAN, wie die, die Sie normalerweise nutzen, und die Sie auch weiterhin für Überweisungen benötigen. Gehen Sie auf Datei-Einstellungen - Abrechnungssysteme - QR-Rechnung und geben Sie die entsprechenden Daten für Ihre Bank (auf die blaue Schrift klicken und auswählen) und die IBAN ein.
  
-![settings.jpg](/ungrad/images/qr_bills_settings.jpg)
+![settings.jpg](https://elexis.ch/ungrad/images/qr_bills_settings.jpg)
 
 Beachten Sie, dass die derzeitige Spezifikation QR-Rechnung von ISO 20022 nur IBAN-Nummern mit CH und LI Präfix zulässt.
 
