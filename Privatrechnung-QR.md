@@ -18,4 +18,4 @@ Für die Rechnungsausgabe wählen Sie einfach "Privatrechnung QR PDF":
 
 ![Ausdrucken](https://elexis.ch/ungrad/images/print_privatrechnung_qr.png)
 
-Die Bedeutung der einzelnen Felder ist gleich, wie beim Plugin [QR-Rechnungen](/ungrad/features/qr_bills/).
+Die Bedeutung der einzelnen Felder ist gleich, wie beim Plugin [QR-Rechnung](https://github.com/rgwch/elexis-ungrad/wiki/QR%E2%80%90Rechnung).
