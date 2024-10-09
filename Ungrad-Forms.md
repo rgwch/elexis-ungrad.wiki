@@ -12,9 +12,11 @@ Wenn Sie bisher in Ihrem Elexis-Textsystem mit standardisierten Vorlagen gearbei
 Mit diesem Plugin erstellte Schreiben sehen z.B. so aus:
 
 Aus HTML bzw. Pug:
+
 ![Html-Vorlage](https://github.com/rgwch/elexis-ungrad/blob/master/ch.elexis.ungrad.forms/doc/pdf.png?raw=true)
 
 Aus Medforms:
+
 ![Medforms-Vorlage](https://github.com/rgwch/elexis-ungrad/blob/master/ch.elexis.ungrad.forms/doc/physio.png?raw=true)
 
 So erstellte Dokumente werden in einem Ausgabeverzeichnis gespeichert und können direkt gedruckt und per Mail versendet werden. 
@@ -25,7 +27,7 @@ Ungrad Forms ist mit [Elexis Ungrad 2023](https://elexis.ch/ungrad2023/elexis-co
 
 Danach können Sie unter Datei->Einstellungen->Elexis Ungrad->Forms die entsprechenden Einstellungen setzen:
 
-![Settings](/ungrad/images/forms-settings.png)
+![Settings](https://elexis.ch/ungrad/images/forms-settings.png)
 
 * Vorlagenverzeichnis: In diesem Verzeichnis sucht Ungrad Forms jeweils nach Vorlagen, wenn Sie ein neues Dokument erstellen wollen.
 * PUG-Compiler (optional): Ausführbares Programm, das Pug-Dateien nach HTML wandelt. Dies wird weiter unten näher erklärt.
@@ -97,7 +99,7 @@ Spezielle Anweisungen für Elexis-Forms werden als data-xxx Attribute erteilt. D
 
 Obiges Formular würde dann so angezeigt:
 
-![Forms-View](/ungrad/images/forms-view.png)
+![Forms-View](https://elexis.ch/ungrad/images/forms-view.png)
 
 Wie Sie sehen, werden nur die mit data-input gekennzeichneten Felder angezeigt, und als reiner Text eingegeben. Sie können zwar durchaus theoretisch auch html-Tags im Text einbauen, die bei der Ausgabe umgesetzt werden, aber im Prinzip wird die Gestaltung des Briefs nur durch die Formular-Vorlage definiert. 
 
@@ -287,6 +289,6 @@ Dazu müssen Sie in den Einstellungen eine Bilddatei mit der gewünschten Signat
 
 Sie können dann im Listenmodus ein Dokument auswählen und den "Signieren" Button klicken. (Dieser Button wird nur angezeigt, wenn eine Signatur-Datei in den Einstellungen angegeben wurde).
 
-![Dokument signieren](/ungrad/images/form-sign.png)
+![Dokument signieren](https://elexis.ch/ungrad/images/form-sign.png)
 
 Dann wird die Signatur auf das makierte Dokument "gestempelt" und eine neue Datei mit demselben Namen und der suffix _signed erstellt.
