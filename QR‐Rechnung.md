@@ -160,6 +160,6 @@ Wenn alles nach Ihren Wünschen aussieht, kopieren Sie die fertige qr-rechnung.h
 
 Konfigurieren Sie dann das QR Plugin wie eingangs gezeigt, so dass es auf diese Vorlagen zurückgreift.
 
-Die zweite benötigte Vorlage ist die [Formalisierte Tarmed-Rechnung](https://github.com/rgwch/elexis-ungrad/blob/ungrad2022/ch.elexis.ungrad.qrbills/rsc/tarmed44_page1.html). Diese sollten Sie wirklich nur ändern, wenn Sie dehr genau wissen, was Sie tun.
+Die zweite benötigte Vorlage ist die [Formalisierte Tarmed-Rechnung](https://github.com/rgwch/elexis-ungrad/blob/ungrad2022/ch.elexis.ungrad.qrbills/rsc/tarmed44_page1.html). Diese sollten Sie wirklich nur ändern, wenn Sie sehr genau wissen, was Sie tun.
 
 
