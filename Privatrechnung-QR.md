@@ -1,6 +1,6 @@
 ## Wozu?
 
-Auch Privatrechnungen müssen seit September 2022 natürlich dem QR-Standard entsprechen. Näheres dazu s. unter [QR-Rechnungen](/ungrad/features/qr_bills/)
+Auch Privatrechnungen müssen seit September 2022 natürlich dem QR-Standard entsprechen. Näheres dazu s. unter [QR-Rechnung](https://github.com/rgwch/elexis-ungrad/wiki/QR%E2%80%90Rechnung)
 
 Das Plugin Privatrechnung QR ist eine Weiterentwicklung des früheren Plugins "Privatrechnung Berchtold" und benutzt dessen Tarifsystem. Es kann daher auch alte Leistungen dieses Systems lesen und verrechnen.
 
