@@ -32,14 +32,14 @@ Die Zeilen für die Vorlagen können Sie erst mal leer lassen, ich werde weiter 
  
 Sie können dieses Plugin zur Rechnungsausgabe für jedes andere Abrechnungssystem verwenden:
  
-![settings2.jpg](/ungrad/images/qr_bills_settings2.jpg)
+![settings2.jpg](https://elexis.ch/ungrad/images/qr_bills_settings2.jpg)
  
 
 ## Nutzung
  
 Wählen Sie bei der Rechnungsausgabe das Ziel "Rechnung mit QR-Code". 
  
-![output.jpg](/ungrad/images/qr_bills_output.jpg)
+![output.jpg](https://elexis.ch/ungrad/images/qr_bills_output.jpg)
  
 Für jede Rechnung werden fünf Dateien geschrieben: 
 
