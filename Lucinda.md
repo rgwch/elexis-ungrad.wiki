@@ -12,11 +12,11 @@ Der [Lucinda Server](https://github.com/rgwch/Lucinda) muss separat (auf einem b
 
 ## Konfiguration
 
-![Preferences](/ungrad/images/Settings-Lucinda.png)
+![Preferences](https://elexis.ch/ungrad/images/Settings-Lucinda.png)
 
 Geben Sie hier die Adresse des Lucinda-Servers und dessen Port (standardmässig 9997) ein. "Maximum hit count" bezeichnet, wie viele Dokumente maximal geladen und angezeigt werden (je nach Eingabe könnte eine Suche ja Tausende von Treffern liefern).
 
-Unter "Einlese-Scripts" können Sie ein oder mehrere Scripts/Batchfiles angeben, die zum Importieren neuer Dokumente dienen können. Dabei ist das Format "Name:Pfad/zur/ausführbaren/datei" Ein Beispiel für ein Einlese-Script finden Sie [hier](/ungrad/reference/scanimage/).
+Unter "Einlese-Scripts" können Sie ein oder mehrere Scripts/Batchfiles angeben, die zum Importieren neuer Dokumente dienen können. Dabei ist das Format "Name:Pfad/zur/ausführbaren/datei" Ein Beispiel für ein Einlese-Script finden Sie [hier](https://elexis.ch/ungrad/reference/scanimage/).
 
 Unter "Auszuschliessende Metadaten" können Sie Dateieigenschaften angeben, die Sie uninteressant finden und darum nicht anzeigen möchten. Ich gehe weiter unten darauf näher ein.
 
@@ -30,11 +30,11 @@ Lucinda hat zwei Betriebsmodi:
 
 Entweder können Sie sich einfach das Dokumentenverzeichnis anzeigen lassen:
 
-![Dateiansicht](/ungrad/images/Lucinda-Dateiansicht.png)
+![Dateiansicht](https://elexis.ch/ungrad/images/Lucinda-Dateiansicht.png)
 
 Oder ein Fenster mit Suchoptionen und mehreren Dokumentenquellen:
 
-![Bild 1](/ungrad/images/Hauptfenster-Lucinda.png)
+![Bild 1](https://elexis.ch/ungrad/images/Hauptfenster-Lucinda.png)
 
 Die Umschaltung der beiden Modi erfolgt über den Button (1).
 
@@ -95,7 +95,7 @@ vielen Scanner mehrere Seiten in einem Rutsch doppelseitig einlesen. Das so eing
 Unter Datei->Einstellungen->Elexis-Ungrad->Lucinda können Sie ein oder mehrere Scripts bzw. Batch-Dateien eintragen, die zum Einscannen von Dokumenten dienen.
 Sie können die so deklarierten Scripts über das Lucinda-Menu aufrufen:
 
-![Scanner Menu](/ungrad/images/Lucinda-Scannermenu.png)
+![Scanner Menu](https://elexis.ch/ungrad/images/Lucinda-Scannermenu.png)
 
 Das Script erhält den Verzeichnisnamen (name-vorname-geburtsdatum) und den Dokumentennamen als Parameter. Für Lucinda ist es irrelevant, was das Script dann tut. Der korrekte Speicherort muss im Script selbst ermittel werden.
 
@@ -111,11 +111,11 @@ Da Lucinda als Ablösung für Omnivore gedacht ist, kann Lucinda auch Omnivore-D
 Um Omnivore-Dokumente für Lucinda zu indizieren und/oder zu verwalten, muss das Omnivore-Fragment für Lucinda installiert sein.
 Das ist normalerweise der Fall. Dann finden Sie einerseits in der Lucinda-Toolbar den Omnivore-Filterknopf (6) und andererseits im View-Menu von Lucinda die Option 'Omnivore-Import'.
 
-![Omnivore Import](/ungrad/images/lucinda_2.png)
+![Omnivore Import](https://elexis.ch/ungrad/images/lucinda_2.png)
 
 Wenn Sie diese Option anwählen, können Sie im folgenden Dialog genauer definieren, was mit den Omnivore-Dokumenten geschehen soll:
 
-![Omnivore Methode](/ungrad/images/omnivore_lucinda.png)
+![Omnivore Methode](https://elexis.ch/ungrad/images/omnivore_lucinda.png)
 
 Falls Sie nicht alle Omnivore-Kategorien bearbeiten wollen, können Sie diese hier angeben. Zum Beispiel "Ausgang,EKG,Persönlich" würde die drei genannten
 Kategorien nicht indizieren und unverändert in Omnivore belassen.
