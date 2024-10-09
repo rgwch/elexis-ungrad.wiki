@@ -7,7 +7,7 @@ sie beispielsweise von einem Scanner kommen, vor dem Indizieren durch eine OCR g
 
 ## Installation
 
-Der Lucinda-Client ist in der Elexis Ungrad [Update-Site](https://elexis.ch/ungrad2024/elexis-ungrad/repository/) und kann über den Elexis-Updatemanager eingebunden werden.
+Der Lucinda-Client ist in der Elexis Ungrad [Update-Site](https://elexis.ch/ungrad2024/3.12/ungrad/) und kann über den Elexis-Updatemanager eingebunden werden.
 Der [Lucinda Server](https://github.com/rgwch/Lucinda) muss separat (auf einem beliebigen PC, idealerweise aber nicht zwingend auf dem Elexis-Server) installiert werden. Am einfachsten geschieht das via [Docker](https://hub.docker.com/r/rgwch/lucinda-server)
 
 ## Konfiguration
