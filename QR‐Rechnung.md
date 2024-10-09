@@ -65,6 +65,7 @@ Die direkte Druckausgabe funktioniert nicht auf allen Systemen. Sie können aber
 
 Die unterste Checkbox gibt Ihnen die Möglichkeit, die HTML-Zwischendateien aufzubewahren, so dass Sie sie analysieren können, wenn die Rechnungen etwa nicht so aussehen, wie erwartet. 
 
+Wie Sie Rechnungen automatisiert per Mail senden können, lesen Sie [hier](https://github.com/rgwch/elexis-ungrad/wiki/Rechnungen-per-Mail).
 
 ## Mögliche Probleme
  
