@@ -22,7 +22,7 @@ Beachten Sie, dass die derzeitige Spezifikation QR-Rechnung von ISO 20022 nur IB
  
 Sie können dieses Plugin zur Rechnungsausgabe für jedes andere Abrechnungssystem verwenden:
  
-![settings2.jpg](/ungrad/images/qr_bills_settings2.jpg)
+![settings2.jpg](https://elexis.ch/ungrad/images/qr_bills_settings2.jpg)
  
 
 ## Nutzung
@@ -30,12 +30,11 @@ Sie können dieses Plugin zur Rechnungsausgabe für jedes andere Abrechnungssyst
 Wählen Sie bei der Rechnungsausgabe das Ziel "Rechnung mit QR-Code". Im Feld darunter tragen Sie das Verzeichnis ein, in das die Rechnungen
  geschrieben werden sollen. 
  
-![output.jpg](/ungrad/images/qr_bills_output.jpg)
+![output.jpg](https://elexis.ch/ungrad/images/qr_bills_output.jpg)
  
-Die Rechnungen werden als id.html geschrieben, wobei für ID eine Kombination aus Patientennummer und Rechnungsnummer eingesetzt wird. In den meisten Fällen werden Sie die Rechnung aber nicht als HTML haben wollen, sondern entweder als PDF, um sie dem Patienten per Mail zu senden, oder Sie möchten sie zum Drucker schicken.
+Die Rechnungen werden zunächst als rechnungsnummer.html geschrieben. In den meisten Fällen werden Sie die Rechnung aber nicht als HTML haben wollen, sondern entweder als PDF, um sie dem Patienten per Mail zu senden, oder Sie möchten sie zum Drucker schicken.
  
-Im Feld "Nachbearbeitung" können Sie irgendein beliebiges Programm angeben, das die Rechnungen weiterverarbeitet. (Hier im Beispiel werden HTML zu PDF Rechnungen umgewandelt).
-
+In den meisten Fällen werden Sie die HTML Zwischendatei nicht aufbewahren wollen.
 
 ## Mögliche Probleme
  
@@ -76,5 +75,5 @@ QRR
 3 Konsultationen von 07.05.2016 bis 03.01.2017
 ```
 
-(Die Papierversion dieser Rechnung sehen Sie unter [example.pdf](/ungrad/images/qr_bills_example.pdf) )
+(Die Papierversion dieser Rechnung sehen Sie unter [example.pdf](https://www.elexis.ch/ungrad/images/qr_bills_example.pdf) )
 
