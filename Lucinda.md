@@ -99,7 +99,7 @@ Sie können die so deklarierten Scripts über das Lucinda-Menu aufrufen:
 
 Das Script erhält den Verzeichnisnamen (name-vorname-geburtsdatum) und den Dokumentennamen als Parameter. Für Lucinda ist es irrelevant, was das Script dann tut. Der korrekte Speicherort muss im Script selbst ermittel werden.
 
-Beispielsweise kann ein solches Script unter Linux dann so aussehen, wie [hier](/ungrad/reference/scanimage) gezeigt.
+Beispielsweise kann ein solches Script unter Linux dann so aussehen, wie [hier](https://elexis.ch/ungrad/reference/scanimage) gezeigt.
 
 #### Omnivore-Dokumente
 
