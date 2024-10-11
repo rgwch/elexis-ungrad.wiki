@@ -1,6 +1,6 @@
 ## Wozu?
 
-Das Elexis-Textsystem ist bekanntermassen eines der grössten Ärgernisse des Programms. Es gab mehrere Ansätze, von denen keiner wirklich rundum überzeugen kann. Die Schwierigkeit besteht darin, eine externe Office-Suite zu steuern, und das unter allen unterstützten Betriebssystemen gleichermassen.
+Das Elexis-Textsystem ist bekanntermassen eines der grössten Ärgernisse des Programms (ich darf das schreiben, weil ich es ursprünglich entwickelt habe...). Es gab mehrere Verbesserungs-Ansätze, von denen keiner wirklich rundum überzeugen kann. Die Schwierigkeit besteht darin, eine externe Office-Suite zu steuern, und das unter allen unterstützten Betriebssystemen gleichermassen.
 
 Nun ist es eigentlich für viele Aufgaben unnötig komplex, eine ganze Office-Suite hochzufahren.
 
