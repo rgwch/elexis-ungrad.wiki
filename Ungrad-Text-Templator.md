@@ -6,7 +6,7 @@ Als Vorlagen können dabei die vom OpenOffice- oder Word-Plugin gewohnten Vorlag
 
 ## Wie
 
-Ungrad Text Templator ist mit [Elexis Ungrad 2024](https://elexis.ch/ungrad2024/3.12/core/) kompatibel und kann dort ganz normal via "Hilfe->Neue Software" installiert werden. Es funktioniert unter allen von Elexis Ungrad unterstützten Betriebssystemen, getestet unter Ubuntu, MacOS und Windows 11, aber wie immer kann natürlich keine Garantie für ein bestimmtes System übernommen werden.
+Ungrad Text Templator ist mit [Elexis Ungrad 2024](https://elexis.ch/ungrad2024/3.12/products/) kompatibel und kann dort ganz normal via "Hilfe->Neue Software" installiert werden. Es funktioniert unter allen von Elexis Ungrad unterstützten Betriebssystemen, getestet unter Ubuntu, MacOS und Windows 11, aber wie immer kann natürlich keine Garantie für ein bestimmtes System übernommen werden.
 
 Wegen einer notwendigen Änderung am Kern kann dieses Plugin nicht mit dem Medelexis-Elexis oder dem Standard-Elexis verwendet werden. Sie benötigen einen Elexis-Ungrad Kern.
 
