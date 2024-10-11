@@ -31,4 +31,4 @@ Die entsprechenden Zugangsdaten können Sie beim Provider erfragen; Es sind dies
 
 ### IMAP Verbindung
 
-Diese Einstellungen für den E-Mail-Empfang werden derzeit nur vom [Eingangsfach](/ungrad/features/inbox_de) benötigt. Tragen Sie dieselben Daten ein, wie bei Ihrem Mailprogramm für den Empfang von Mails. Beachten Sie, dass Ungrad die Mails nur analysiert, aber weder als "gelesen" markiert noch löscht. Sie können sie als dennoch weiterhin mit dem Mailprogramm wie gewohnt betrachten und bearbeiten.
+Diese Einstellungen für den E-Mail-Empfang werden derzeit nur vom [Eingangsfach](https://github.com/rgwch/elexis-ungrad/wiki/Ungrad-Inbox) benötigt. Tragen Sie dieselben Daten ein, wie bei Ihrem Mailprogramm für den Empfang von Mails. Beachten Sie, dass Ungrad die Mails nur analysiert, aber weder als "gelesen" markiert noch löscht. Sie können sie als dennoch weiterhin mit dem Mailprogramm wie gewohnt betrachten und bearbeiten.
