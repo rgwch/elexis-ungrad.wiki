@@ -2,7 +2,7 @@
 
 Auf der Einstellungsseite (Datei->Einstellungen) finden Sie unter "Elexis-Ungrad" die für die Ungrad Plugins spezifischen Einstellungen
 
-![Ungrad Gemeinsam](/ungrad/images/settings_ungrad.png)
+![Ungrad Gemeinsam](https://elexis.ch/ungrad/images/settings_ungrad.png)
 
 ### Dokumentenverzeichnis
 
