@@ -9,6 +9,7 @@ Plugins:
 * [Privatrechnung QR](Privatrechnung-QR)
 * [Ungrad Formulare](https://github.com/rgwch/elexis-ungrad/wiki/Ungrad-Forms)
 * [Ungrad Eingangsfach](https://github.com/rgwch/elexis-ungrad/wiki/Ungrad-Inbox)
+* [Manuelle Laboreingabe] (https://github.com/rgwch/elexis-ungrad/wiki/Manuelle-Laboreingabe)
 
 
 [Tipps](tipps)
