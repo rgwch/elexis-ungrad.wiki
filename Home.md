@@ -11,6 +11,6 @@ Plugins:
 * [Ungrad Formulare](https://github.com/rgwch/elexis-ungrad/wiki/Ungrad-Forms)
 * [Ungrad Eingangsfach](https://github.com/rgwch/elexis-ungrad/wiki/Ungrad-Inbox)
 * [Manuelle Laboreingabe](https://github.com/rgwch/elexis-ungrad/wiki/Manuelle-Laboreingabe)
-* [Ungrad Text Templator]()
+* [Ungrad Text Templator](https://github.com/rgwch/elexis-ungrad/wiki/Ungrad-Text-Templator)
 
 [Tipps](tipps)
