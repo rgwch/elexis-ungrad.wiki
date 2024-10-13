@@ -4,7 +4,7 @@ Sie können beim QR-Rechnung Plugin pro Fall entscheiden, ob Rechnungen per Mail
 Gehen Sie zu Einstellungen->Abrechnungssystem->QR-Rechnung
 ![grafik](https://github.com/user-attachments/assets/13f42a6f-ea7d-4ca2-97bc-c6bbfb8238df)
 
-Sie können die zu prüfende Eigenschaft nennen, wie Sie wollen, ich verwende "Rechnung per Mail". Diese Eigenschaft wird süäter bei der Falldefinition benötigt. Das Feld Nachrichtentitel definiert das "Subject-Feld der zu sendenen E-Mail, das für alle Mails dasselbe ist.
+Sie können die zu prüfende Eigenschaft nennen, wie Sie wollen, ich verwende "Rechnung per Mail". Diese Eigenschaft wird später bei der Falldefinition benötigt. Das Feld Nachrichtentitel definiert das "Subject-Feld der zu sendenen E-Mail, das für alle Mails dasselbe ist.
 Das Feld Standard-Nachrichtentxt definiert den "body", also den eigentlichen Mailtext. Dieser Text wird dann eingesetzt, wenn in der Falldefinition nichts anderes genannt ist.
 
 ## Abrechnungs-System
