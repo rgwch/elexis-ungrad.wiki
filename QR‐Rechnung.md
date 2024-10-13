@@ -17,7 +17,7 @@ Elexis Ungrad kann seit Version 2018 standardkonforme QR-Codes auf PDF ausgeben,
 
 ## Installation
 
- Sie können ch.elexis.ungrad.qrbills über die Software-Installation in Elexis Ungrad 2023 installieren.
+ Sie können ch.elexis.ungrad.qrbills über die Software-Installation in Elexis Ungrad 2024 installieren.
  Ausserdem muss das feature "Elexis Swiss OpenSource Feature" aus der Gruppe "Basispakete" installiert sein. 
 
 ## Konfiguration
