@@ -16,7 +16,7 @@ Zum Erstellen von Dokumenten bebötigen Sie ein externes Textprogramm. Ich empfe
 ## Benötigte Plugins installieren
 Sie können später jederzeit weitere Plugins nachinstallieren, hier sehen Sie die Grundausstattung.
 
-Wählen Sie im Elexis-Menü "Hilfe->Neue Software installieren". Wählen Sie aus der Box "Verwenden" zunächst das "base-Repository:
+Wählen Sie im Elexis-Menü "Hilfe->Neue Software installieren". Wählen Sie aus der Box "Verwenden" zunächst das "base"-Repository:
 ![grafik](https://github.com/user-attachments/assets/b4e242cf-32dc-48d4-80e7-44dcb3223ca1)
 
 Wir empfehlen als minimalen Ausgangspunkt folgende Plugins: Basispakete/Elexis Swiss OpenSource Feature, Dokumentenverwaltung/Omnivore, Finanzen/PDF Rechnungsdrucker mit QR-Code,Organisation/Agenda Feature. Nach Kliock auf "weiter" müssen Sie bestätigen, dass Sie der Update-Site vertrauen. Nach der Installation sollten Sie Elexis neu starten. 
