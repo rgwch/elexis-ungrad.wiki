@@ -4,7 +4,7 @@ Nicht in allen Praxen sind alle Laborgeräte direkt an Elexis angeschlossen. Das
 
 ## Installation
 
-Das Labenter feature ist über die Elexis-Ungrad Update Seite (<https://elexis.ch/ungrad2023/elexis-ungrad/repository>) zu installieren. Es ist sowohl mit Elexis Ungrad 2023 als auch mit Elexis 3.4 kompatibel.
+Das Labenter feature ist über die Elexis-Ungrad Update Seite (<https://elexis.ch/ungrad2024/3.12/ungrad/>) zu installieren. Es ist sowohl mit Elexis Ungrad 2023 als auch mit Elexis 3.4 kompatibel.
 
 ## Konfiguration
 
