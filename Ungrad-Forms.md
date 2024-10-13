@@ -23,7 +23,7 @@ So erstellte Dokumente werden in einem Ausgabeverzeichnis gespeichert und könne
 
 ## Wie?
 
-Ungrad Forms ist mit [Elexis Ungrad 2023](https://elexis.ch/ungrad2023/elexis-core/) kompatibel und kann dort ganz normal via "Hilfe->Neue Software" installiert werden. Es funktioniert unter allen von Elexis Ungrad unterstützten Betriebssystemen, getestet unter Ubuntu, MacOS und Windows 10, aber wie immer kann natürlich keine Garantie für ein bestimmtes System übernommen werden.
+Ungrad Forms ist mit [Elexis Ungrad 2024](https://elexis.ch/ungrad2024/3.12/products/) und vermutlich auch den meisten anderen Elexis-Versionen ab 3.8 kompatibel (Aber ich kann nicht alle testen...) und kann ganz normal via "Hilfe->Neue Software" aus dem [Ungrad Repository](https://elexis.ch/ungrad2024/3.12/ungrad/) installiert werden. Es funktioniert unter allen von Elexis Ungrad unterstützten Betriebssystemen, getestet unter Ubuntu, MacOS und Windows 10, aber wie immer kann natürlich keine Garantie für ein bestimmtes System übernommen werden.
 
 Danach können Sie unter Datei->Einstellungen->Elexis Ungrad->Forms die entsprechenden Einstellungen setzen:
 
