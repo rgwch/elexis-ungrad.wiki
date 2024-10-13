@@ -109,7 +109,7 @@ HTML ist manchmal bei komplexeren Seiten etwas schwer lesbar (und schreibbar), A
 
 Eine pug-Vorlage kann zum Beispiel so aussehen:
 
-```toml
+```pug
 extends a4 
 
 block content
@@ -139,7 +139,7 @@ block content
 Ich möchte da nicht allzu tief darauf eingehen, Sie können leicht die oben besprochenen Elemente und Attribute in vereinfachter Schreibweise erkennen.
 Am Anfang steht 'extends a4', und das macht einen guten Teil des Charme von pug aus: in a4.pug sind Elemente, die für alle a4-Vorlagen gemeinsam sind, abgelegt. Ich muss z.B. den Briefkopf also nur einmal schreiben, dann wird er automatisch für alle Vorlagen verwendet, und auch eine Änderung wird automatisch in allen Vorlagen nachgeführt. Diese a4.pug kann z.B. so aussehen, und hier können und sollten Sie natürlich so modifizieren, dass der Briefkopf und das Layout Ihrer Praxis erscheint:
 
-```toml
+```pug
 doctype html
 html(lang="de")
   head
