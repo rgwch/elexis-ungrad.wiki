@@ -1,4 +1,4 @@
-Dies ist nur eine Kurzversion. Suführlichere Installationsanleitungen finden Sie auf elexis.info und medelexis.ch
+Dies ist nur eine Kurzversion. Ausführlichere Installationsanleitungen finden Sie auf [Elexis Ungrad](https://www.elexis.ch/ungrad/) und bei [Medelexis AG](https://www.medelexis.ch)
 
 ## Java installieren 
 Installieren Sie Java 17 für Ihr Betriebssystem. Es genügt das JRE. Wir empfehlenb, die Version von [Adoptium](https://adoptium.net/de/temurin/releases/) zu verwenden, da die Originalversion von Oracle mit schwierig verständlichen Lizenzbedinungen belastet ist.
