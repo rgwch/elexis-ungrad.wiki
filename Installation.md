@@ -1,11 +1,11 @@
 Dies ist nur eine Kurzversion. Ausführlichere Installationsanleitungen finden Sie auf [Elexis Ungrad](https://www.elexis.ch/ungrad/) und bei [Medelexis AG](https://www.medelexis.ch)
 
 ## Java installieren 
-Installieren Sie Java 17 für Ihr Betriebssystem. Es genügt das JRE. Wir empfehlenb, die Version von [Adoptium](https://adoptium.net/de/temurin/releases/) zu verwenden, da die Originalversion von Oracle mit schwierig verständlichen Lizenzbedinungen belastet ist.
+Installieren Sie Java 17 für Ihr Betriebssystem. Es genügt das JRE. Ich empfehle, die Version von [Adoptium](https://adoptium.net/de/temurin/releases/) zu verwenden, da die Originalversion von Oracle mit schwierig verständlichen Lizenzbedinungen belastet ist.
 ![grafik](https://github.com/user-attachments/assets/4d590aef-9797-49fc-aa4b-8141cef5128b)
 
 ## Textprogramm installieren
-Zum Erstellen von Dokumenten bebötigen Sie ein externes Textprogramm. Wir empfehlen [LibreOffice](https://de.libreoffice.org/download/download/).
+Zum Erstellen von Dokumenten bebötigen Sie ein externes Textprogramm. Ich empfehle [LibreOffice](https://de.libreoffice.org/download/download/).
 
 ## Elexis herunterladen und entpacken
 * Gehen Sie zum [Elexis Ungrad Repository](https://www.elexis.ch/ungrad2024/3.12/products/) und laden Sie dort das Paket für Ihr Betriebssystem herunter.
