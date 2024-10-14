@@ -1,16 +1,5 @@
 # Elexis Ungrad
 
-[Installation](Installation)
+Dies ist eine Sammlung von verschiedenen nicht-Standard-Plugins für [Elexis](https://github.com/elexis). Sie sind abgestimmt auf Elexis 3.12, sollten aber auch mit anderen Versionen funktionieren, sofern dieselbe Basis (Java17) benutzt wird.
 
-[Gemeinsame Einstellungen](https://github.com/rgwch/elexis-ungrad/wiki/Gemeinsame-Einstellungen)
-
-Plugins:
-* [Lucinda](Lucinda)
-* [QR-Rechnung](https://github.com/rgwch/elexis-ungrad/wiki/QR%E2%80%90Rechnung),  [Rechnungen per Mail](https://github.com/rgwch/elexis-ungrad/wiki/Rechnungen-per-Mail)
-* [Privatrechnung QR](Privatrechnung-QR)
-* [Ungrad Formulare](https://github.com/rgwch/elexis-ungrad/wiki/Ungrad-Forms)
-* [Ungrad Eingangsfach](https://github.com/rgwch/elexis-ungrad/wiki/Ungrad-Inbox)
-* [Manuelle Laboreingabe](https://github.com/rgwch/elexis-ungrad/wiki/Manuelle-Laboreingabe)
-* [Ungrad Text Templator](https://github.com/rgwch/elexis-ungrad/wiki/Ungrad-Text-Templator)
-
-[Tipps](tipps)
+Von einer laufenden Elexis-Installation aus können Sie dieses Repository 
