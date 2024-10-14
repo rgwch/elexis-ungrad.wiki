@@ -1,4 +1,4 @@
-[Elexis Ungrad Wiki](https://github.com/rgwch/elexis-ungrad/wiki)
+[Startseite](https://github.com/rgwch/elexis-ungrad/wiki)
 
 [Installation](Installation)
 
