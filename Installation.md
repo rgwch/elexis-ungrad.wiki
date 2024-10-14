@@ -1,4 +1,6 @@
-Dies ist nur eine Kurzversion. Ausführlichere Installationsanleitungen finden Sie auf [Elexis Ungrad](https://www.elexis.ch/ungrad/) und bei [Medelexis AG](https://www.medelexis.ch)
+Wie auf der Eingangsseite beschrieben, könne Sie die Elexis-Ungrad-Plugins in ihre bestehende Elexis-Installation installieren. Falls Sie aber ganz von null anfangen, oder eine "reine" Elexis-Ungrad Installation möchten, können Sie das auch tun:
+
+(Ausführlichere Installationsanleitungen finden Sie auf [Elexis Ungrad](https://www.elexis.ch/ungrad/) und bei [Medelexis AG](https://www.medelexis.ch))
 
 ## Java installieren 
 Installieren Sie Java 17 für Ihr Betriebssystem. Es genügt das JRE. Ich empfehle, die Version von [Adoptium](https://adoptium.net/de/temurin/releases/) zu verwenden, da die Originalversion von Oracle mit schwierig verständlichen Lizenzbedinungen belastet ist.
