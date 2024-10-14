@@ -3,7 +3,7 @@
 There's a constant irritation, since uper/lower case was not applied consequently, and especially, if a developer uses a windows machine, sometimes acces simply doesn't work.
 So better use only lower case in table names.
 
-But if you have already an Elexs database with upper case? or even mixed case? No Problem in Windows, but in Linux do the following:
+But if you have already an Elexis database with upper case? or even mixed case? No Problem in Windows, but in Linux do the following:
 
  * Make a complete dump of the database
  * drop the database
@@ -15,7 +15,8 @@ Then all table names will be consistently lower case, and queries will be transf
 
 Note: lower_case_table_names=2 doesn't work on linux. The mysql server resets this always to 0 on startup. But the value 1 is ok and works as expected.
 
-if you use nodejs/mpm, there's a simoler way: [normalize_mysqldb](https://www.npmjs.com/package/@rgwch/normalize_mysqldb)
+## Easier way:
+if you use nodejs/npm, there's an easier way: [normalize_mysqldb](https://www.npmjs.com/package/@rgwch/normalize_mysqldb)
 
 [reference: mysql docs](http://dev.mysql.com/doc/refman/5.7/en/identifier-case-sensitivity.html)
 
