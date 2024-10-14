@@ -1,6 +1,6 @@
 [Startseite](https://github.com/rgwch/elexis-ungrad/wiki)
 
-[Installation](Installation)
+[Installation](Installation)<br />
 [Gemeinsame Einstellungen](https://github.com/rgwch/elexis-ungrad/wiki/Gemeinsame-Einstellungen)
 
 Plugins:
