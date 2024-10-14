@@ -1,4 +1,4 @@
-Wie auf der Eingangsseite beschrieben, könne Sie die Elexis-Ungrad-Plugins in ihre bestehende Elexis-Installation installieren. Falls Sie aber ganz von null anfangen, oder eine "reine" Elexis-Ungrad Installation möchten, können Sie das auch tun:
+Wie auf der Eingangsseite beschrieben, können Sie die Elexis-Ungrad-Plugins in ihre bestehende Elexis-Installation installieren. Falls Sie aber ganz von null anfangen, oder eine "reine" Elexis-Ungrad Installation möchten, können Sie das auch tun:
 
 (Ausführlichere Installationsanleitungen finden Sie auf [Elexis Ungrad](https://www.elexis.ch/ungrad/) und bei [Medelexis AG](https://www.medelexis.ch))
 
