@@ -5,8 +5,7 @@
 
 Plugins:
 * [Lucinda](Lucinda)
-* [QR-Rechnung](https://github.com/rgwch/elexis-ungrad/wiki/QR%E2%80%90Rechnung),  [Rechnungen per Mail](https://github.com/rgwch/elexis-ungrad/wiki/Rechnungen-per-Mail)
-* [Privatrechnung QR](Privatrechnung-QR)
+* [Tardoc View](Tardoc View)
 * [Ungrad Formulare](https://github.com/rgwch/elexis-ungrad/wiki/Ungrad-Forms)
 * [Ungrad Eingangsfach](https://github.com/rgwch/elexis-ungrad/wiki/Ungrad-Inbox)
 * [Manuelle Laboreingabe](https://github.com/rgwch/elexis-ungrad/wiki/Manuelle-Laboreingabe)
